@@ -20,7 +20,7 @@ env:
   # renovate: datasource=github-releases depName=rhysd/actionlint
   ACTIONLINT_VERSION: "1.7.12"
   # renovate: datasource=npm depName=renovate
-  RENOVATE_VERSION: "45.26.0"
+  RENOVATE_VERSION: "45.27.0"
 
 jobs:
   build:
