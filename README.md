@@ -4,6 +4,8 @@ Personal website: a static landing page at the root and a Hugo blog in `blog/`, 
 
 ## Blog development
 
+The submodules use SSH URLs, so cloning them needs an SSH key registered with GitHub.
+
 ```bash
 git submodule update --init --recursive   # themes and CVs
 cd blog
