@@ -12,7 +12,7 @@ showAuthor = true
 
 [author]
   name = "Eduard Marbach"
-  email = "your-email@example.com"
+  email = "" # empty on purpose: the theme defaults to user@example.com, which would end up in the RSS feed
 
 [header]
   logo = "logo.svg"
