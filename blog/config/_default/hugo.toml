@@ -1,7 +1,7 @@
 baseURL = "https://eduard-marbach.de"
 title = "Eduard Marbach"
 copyright = "Eduard Marbach"
-pagination.pagerSize = 3              # for demonstration of pagination
+pagination.pagerSize = 3
 languageCode = "en"
 defaultContentLanguage = "en"
 enableInlineShortcodes = true
