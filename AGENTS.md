@@ -4,7 +4,7 @@ Static personal site and Hugo blog deployed to GitHub Pages.
 
 ## Verify
 
-CI installs the blog with frozen pnpm, builds Hugo, and runs actionlint and zizmor on the deployment workflow. The aggregate job is `check`. Only main-branch builds deploy Pages.
+CI installs the blog with frozen pnpm, builds Hugo, validates the Renovate config, and runs actionlint and zizmor on the deployment workflow. The aggregate job is `check`. Only main-branch builds deploy Pages.
 
 ## Git
 
