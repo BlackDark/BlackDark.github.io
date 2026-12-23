@@ -9,12 +9,6 @@
 [submodule "blog/themes/tailwind"]
 	path = blog/themes/tailwind
 	url = git@github.com:tomowang/hugo-theme-tailwind.git
-[submodule "blog/themes/dream"]
-	path = blog/themes/dream
-	url = git@github.com:g1eny0ung/hugo-theme-dream.git
-[submodule "blog/themes/ananke"]
-	path = blog/themes/ananke
-	url = git@github.com:theNewDynamic/gohugo-theme-ananke.git
 [submodule "blog/themes/plausible-hugo"]
 	path = blog/themes/plausible-hugo
 	url = git@github.com:divinerites/plausible-hugo.git
