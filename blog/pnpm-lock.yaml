@@ -21,8 +21,8 @@ importers:
         specifier: 3.17.6
         version: 3.17.6
       hugo-bin:
-        specifier: 0.170.4
-        version: 0.170.4
+        specifier: 0.171.0
+        version: 0.171.0
       tailwindcss:
         specifier: 4.3.5
         version: 4.3.5
@@ -468,8 +468,8 @@ packages:
     resolution: {integrity: sha512-y5jx4isTOKEC5Hu1lswc+IxytGlqDmwF1qJtk9qIS8l1KVxuHO5g522UfmErt1H2pMcH/xq+KiFQUB8aVWIABA==}
     engines: {node: '>=10.19.0'}
 
-  hugo-bin@0.170.4:
-    resolution: {integrity: sha512-6NcHzLw/oXH8MKDu+nyPpes2lx7lbluc30/wFV3AhGX29m9GvsJ2N3ukyV2mMkkOEnBphwMetAxnmI6dywGC+A==}
+  hugo-bin@0.171.0:
+    resolution: {integrity: sha512-mn5qwLc0fbCVPXjFYWxuFgsPae+iaKfr8wUIEkBEtkIU7bKZrFH1+s5pwtMKjgB7zCLz7Afzqvp8v0XLBALbcA==}
     engines: {node: '>=22.12.0'}
     hasBin: true
 
@@ -1427,7 +1427,7 @@ snapshots:
       quick-lru: 5.1.1
       resolve-alpn: 1.2.1
 
-  hugo-bin@0.170.4:
+  hugo-bin@0.171.0:
     dependencies:
       '@xhmikosr/bin-wrapper': 14.5.2
       '@xhmikosr/decompress-pkg': 0.1.1
