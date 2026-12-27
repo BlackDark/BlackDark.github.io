@@ -2,7 +2,7 @@ baseURL = "https://eduard-marbach.de"
 title = "Eduard Marbach"
 copyright = "Eduard Marbach"
 pagination.pagerSize = 3
-languageCode = "en"
+locale = "en"
 defaultContentLanguage = "en"
 enableInlineShortcodes = true
 # prevent build failures when using Hugo's Instagram shortcode due to deprecated Instagram API.

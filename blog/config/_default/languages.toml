@@ -1,7 +1,7 @@
 [en]
-  languageCode = 'en-US'
-  languageDirection = 'ltr'
-  languageName = 'English'
+  locale = 'en-US'
+  direction = 'ltr'
+  label = 'English'
   weight = 1
   [en.menu]
     [[en.menu.main]]
