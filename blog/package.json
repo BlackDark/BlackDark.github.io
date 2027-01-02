@@ -10,7 +10,7 @@
     "@tailwindcss/postcss": "4.3.5",
     "@tailwindcss/typography": "0.5.20",
     "alpinejs": "3.17.6",
-    "hugo-bin": "0.171.1",
+    "hugo-bin": "0.171.2",
     "tailwindcss": "4.3.5"
   },
   "devDependencies": {
